@@ -1,5 +1,8 @@
 {
   "framework": "vite",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/panocerto", "destination": "https://panocerto.onrender.com/convite", "permanent": false }
+  ]
 }
