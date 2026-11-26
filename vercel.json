@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/panocerto", "destination": "https://panocerto.onrender.com/convite", "permanent": false }
+  ]
+}
